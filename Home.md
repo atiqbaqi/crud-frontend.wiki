@@ -12,3 +12,20 @@ When designing the front-end of a CRUD application that utilizes a RESTful backe
 8. I would also implement proper error handling and logging to make sure that any errors or issues are identified and resolved quickly.
 
 Overall, I would choose to use Node.js, Express.js, EJS and Axios for building the front-end of this application because they are powerful, easy-to-use technologies that are well-suited for building dynamic and responsive web applications.
+
+##High-level System Design:
+
+1. Define the overall architecture of the system, including how the front-end and back-end will interact and communicate.
+2. Identify the main components of the system, including the front-end application built with EJS and Axios, and the back-end API built with Node.js Express.
+3. Incorporate Docker and Microservices in the design to containerize the application and break down the monolithic architecture.
+4. Design the system to be scalable and easily extensible by keeping the front-end and back-end services separate.
+5. Leverage the power of npm packages, middlewares and libraries like express-validator, cors, body-parser and morgan for easier development and security.
+
+## Low-level System Design:
+
+1. Define the specific routes and endpoints of the back-end API that the front-end application will interact with.
+2. Design the front-end application layout and user interface using EJS, and implement axios to make API calls to the back-end.
+3. Use Docker to containerize the application and create separate containers for the front-end and back-end services.
+4. Use microservices architecture to break down the monolithic application into smaller, more manageable services.
+5. Use npm packages like express-validator, cors, body-parser and morgan to validate the requests and handle security issues.
+6. Implement logging and monitoring system to trace the application's performance and troubleshoot issues.
