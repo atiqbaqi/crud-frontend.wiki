@@ -13,7 +13,7 @@ When designing the front-end of a CRUD application that utilizes a RESTful backe
 
 Overall, I would choose to use Node.js, Express.js, EJS and Axios for building the front-end of this application because they are powerful, easy-to-use technologies that are well-suited for building dynamic and responsive web applications.
 
-##High-level System Design:
+## High-level System Design:
 
 1. Define the overall architecture of the system, including how the front-end and back-end will interact and communicate.
 2. Identify the main components of the system, including the front-end application built with EJS and Axios, and the back-end API built with Node.js Express.
