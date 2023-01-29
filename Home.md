@@ -1,5 +1,7 @@
 # System design approach of a front-end web client which consumes a RESTful CRUD API back-end
 
+![crud front end](https://github.com/atiqbaqi/wiki-images/blob/main/front_end_crud_app.png)
+
 When designing the front-end of a CRUD application that utilizes a RESTful backend API, my approach would involve the following steps:
 
 1. First, I would choose a front-end framework that is well-suited for building dynamic, responsive user interfaces. In this case, I choose to use Node.js, Express.js, EJS and Axios and Bootstrap a css framework for responsive design.
