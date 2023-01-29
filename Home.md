@@ -19,7 +19,7 @@ Overall, I would choose to use Node.js, Express.js, EJS and Axios for building t
 2. Identify the main components of the system, including the front-end application built with EJS and Axios, and the back-end API built with Node.js Express.
 3. Incorporate Docker and Microservices in the design to containerize the application and break down the monolithic architecture.
 4. Design the system to be scalable and easily extensible by keeping the front-end and back-end services separate.
-5. Leverage the power of npm packages, middlewares and libraries like express-validator, cors, body-parser and morgan for easier development and security.
+5. Leverage the power of npm packages, middlewares and libraries like express-validator, cors and morgan for easier development and security.
 
 ## Low-level System Design:
 
