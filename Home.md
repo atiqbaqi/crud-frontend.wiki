@@ -11,7 +11,7 @@ When designing the front-end of a CRUD application that utilizes a RESTful backe
 7. Once all the functionality has been implemented and tested, I would deploy the application to a web server for users to access.
 8. I would also implement proper error handling and logging to make sure that any errors or issues are identified and resolved quickly.
 
-Overall, I would choose to use Node.js, Express.js, EJS and Axios for building the front-end of this application because they are powerful, easy-to-use technologies that are well-suited for building dynamic and responsive web applications.
+Overall, I would choose to use Node.js, Express.js, EJS, Axios and Bootstrap for building the front-end of this application because they are powerful, easy-to-use technologies that are well-suited for building dynamic and responsive web applications.
 
 ## High-level System Design:
 
