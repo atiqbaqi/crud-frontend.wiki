@@ -2,7 +2,7 @@
 
 When designing the front-end of a CRUD application that utilizes a RESTful backend API, my approach would involve the following steps:
 
-1. First, I would choose a front-end framework that is well-suited for building dynamic, responsive user interfaces. In this case, I would choose to use Node.js, Express.js, EJS and Axios.
+1. First, I would choose a front-end framework that is well-suited for building dynamic, responsive user interfaces. In this case, I choose to use Node.js, Express.js, EJS and Axios and Bootstrap a css framework for responsive design.
 2. Next, I would use EJS as the templating engine to create the layout and views of the application. EJS allows me to create reusable templates and easily integrate data from the backend API into the front-end.
 3. I would use axios, a promise-based HTTP client, to make API calls to the backend, sending and receiving data in JSON format.
 4. I would also handle the client-side validation and error messages to improve the user experience.
