@@ -27,5 +27,5 @@ Overall, I would choose to use Node.js, Express.js, EJS and Axios for building t
 2. Design the front-end application layout and user interface using EJS, and implement axios to make API calls to the back-end.
 3. Use Docker to containerize the application and create separate containers for the front-end and back-end services.
 4. Use microservices architecture to break down the monolithic application into smaller, more manageable services.
-5. Use npm packages like express-validator, cors, body-parser and morgan to validate the requests and handle security issues.
+5. Use npm packages like express-validator, cors and morgan to validate the requests and handle security issues.
 6. Implement logging and monitoring system to trace the application's performance and troubleshoot issues.
